@@ -22,4 +22,4 @@ First version: profiles and two kinds of applications, the skills and events cat
 
 Out of the first version: automatic HR appointment, legally binding electronic signature, integration with LMS/DU/Learn and the HR system, automatic intelligent matching, attestation, disciplinary assessment, a public ranking of lecturers. The online order does not replace the official procedure: the system records its details.
 
-The analysis, design and prototype are prepared by 24 October. The full platform is not required at this stage according to the provided guidelines. The implementation in src/prototype is a local demonstration with synthetic data; a production backend and authorisation remain the next stage.
+The analysis, design and interface prototype were prepared for the first pre-defence on 24 October 2026. By the end of December 2026 a first working server version exists; it has not been deployed at the university or tested in a pilot. Current stages are listed in the [project plan](plan.md).
